@@ -27,5 +27,34 @@ const send_reservation = async (req, res, next) => {
 };
 
 
+export const getAllReservations = async (req, res, next) => {
+  try {
+    const reservations = await Reservation.find();
+    res.status(200).json({
+      success: true,
+      reservations,
+    });
+  } catch (error) {
+    return next(error);
+  }
+};
+
+export const deleteReservation = async (req, res, next) => {
+  const { id } = req.params;
+  try {
+    const reservation = await Reservation.findById(id);
+    if (!reservation) {
+      return next(new ErrorHandler("Reservation not found!", 404));
+    }
+    await reservation.deleteOne();
+    res.status(200).json({
+      success: true,
+      message: "Reservation Deleted Successfully!",
+    });
+  } catch (error) {
+    return next(error);
+  }
+};
+
 export default send_reservation;
 

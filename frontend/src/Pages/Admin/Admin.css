@@ -1,0 +1,129 @@
+.admin-dashboard {
+  background: #fdfdfd;
+  min-height: 100vh;
+  padding: 50px 20px;
+  font-family: "Oswald", sans-serif;
+  color: #111;
+}
+
+.admin-container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.admin-header {
+  margin-bottom: 40px;
+  text-align: center;
+  position: relative;
+}
+
+.admin-header h1 {
+  font-size: 3rem;
+  font-weight: 500;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  margin-top: 15px;
+  margin-bottom: 10px;
+  color: #111;
+}
+
+.admin-header p {
+  color: #666;
+  font-size: 1.1rem;
+  font-weight: 300;
+}
+
+.back-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  text-decoration: none;
+  color: #111;
+  font-size: 1.1rem;
+  border: 1px solid #111;
+  padding: 8px 20px;
+  border-radius: 30px;
+  transition: all 0.3s ease;
+  background: transparent;
+}
+
+.back-btn:hover {
+  background: #111;
+  color: #fff;
+}
+
+.loading-state,
+.empty-state {
+  text-align: center;
+  padding: 60px;
+  font-size: 1.5rem;
+  color: #555;
+  background: #fff;
+  border: 1px solid #eee;
+  border-radius: 8px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.02);
+}
+
+.table-responsive {
+  width: 100%;
+  overflow-x: auto;
+  background: #fff;
+  border: 1px solid #eee;
+  border-radius: 8px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.03);
+}
+
+.admin-table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+  min-width: 800px;
+}
+
+.admin-table th {
+  background-color: #111;
+  color: #fff;
+  font-weight: 400;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  padding: 15px 20px;
+  font-size: 1.1rem;
+}
+
+.admin-table td {
+  padding: 15px 20px;
+  border-bottom: 1px solid #eee;
+  font-size: 1.15rem;
+  color: #333;
+  font-weight: 300;
+}
+
+.admin-table tr:hover {
+  background-color: #f9f9f9;
+}
+
+.delete-btn {
+  background: transparent;
+  color: #e74c3c;
+  border: 1px solid #e74c3c;
+  padding: 6px 16px;
+  border-radius: 20px;
+  cursor: pointer;
+  font-family: "Oswald", sans-serif;
+  font-size: 1rem;
+  transition: all 0.3s ease;
+}
+
+.delete-btn:hover {
+  background: #e74c3c;
+  color: #fff;
+}
+
+@media (max-width: 768px) {
+  .admin-header h1 {
+    font-size: 2.2rem;
+  }
+  .admin-dashboard {
+    padding: 30px 10px;
+  }
+}
